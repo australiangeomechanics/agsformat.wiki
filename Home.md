@@ -18,5 +18,5 @@ Most commonly it is D.  It is very uncommon in Australia to use a liner, so SPTL
 Unless the Status of a heading is R, a heading can be empty.  Generally there is no requirement to provide a value for every heading, and data receivers should not ask for such. Headings like LOCA_ID and Depth fields should normally be populated.
 
 ## Do Headings or Groups that are not used need to be included in an AGS file?
-Apart from a few required Groups and Headings, there is no need to include heading and tables that have no data.
+Apart from a few required Groups and Headings, there is no need to include headings and groups that have no data.
 
