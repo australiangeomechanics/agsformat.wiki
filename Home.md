@@ -14,3 +14,9 @@ Now we have created IPLT, the answer is much easier to give.  A core run is not 
 ## What SAMP_TYPE should be used for samples from a SPT split spoon?
 Most commonly it is D.  It is very uncommon in Australia to use a liner, so SPTLS is unlikely.
 
+## Do we need to put a value in every heading on a row of a group?
+Unless the Status of a heading is R, a heading can be empty.  Generally there is no requirement to provide a value for every heading, and data receivers should not ask for such. Headings like LOCA_ID and Depth fields should normally be populated.
+
+## Do we need to include Headings or Groups in an AGS file that we don't use?
+Apart form a few required Groups and Headings, there is no need to include heading and tables that have no data.
+
