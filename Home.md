@@ -20,3 +20,5 @@ Unless the Status of a heading is R, a heading can be empty.  Generally there is
 ## Do Headings or Groups that are not used need to be included in an AGS file?
 Apart from a few required Groups and Headings, there is no need to include headings and groups that have no data.
 
+## Which Headings should be used for 3 interval SPTs?
+Use 1, 3 and 5 headings.
