@@ -4,6 +4,8 @@ Guidance and the full AGS 4.1.1 format document with the Australian changes will
 # Versions
 See history here: https://github.com/australiangeomechanics/agsformat/releases
 
+A version name has the following syntax AGS [AGS Major].[AGS Minor].[AGS Revision] AU [AU Major].[AU Minor].[AU Revision].  AU Major will be incremented when [AGS Major].[AGS Minor] increments.  AU Minor will increment each feature release of AGS AU, and AU Revision is incremented for small bug fix releases, and we don’t generally list AU Revision in the name.
+
 # Practical Guidance
 ## Point Load Test
 Australian practice is for the logger to conduct Is(50) tests on rock core under field (not lab) conditions. The RPLT table is for Is(50) tests under lab conditions and it is cumbersome to create this data for field tests. So to make this better match Australian practice we created IPLT for Is(50) conducted under field conditions. IPLT has key headings LOCA_ID, IPLT_DPTH and IPLT_TESN.
