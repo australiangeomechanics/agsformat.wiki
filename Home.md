@@ -25,6 +25,7 @@ Apart from a few required Groups and Headings, there is no need to include headi
 ## Which Headings should be used for 3 interval SPTs?
 Use 1, 3 and 5 headings.
 
-##Using abbreviations which conflict with those from the standard
+## Using abbreviations which conflict with those from the standard
 The AGS file must use the abbreviations that are defined in AGS 4.1.1 AU if one exists for that thing. You can use new abbreviations if there isn't an existing code for that thing.
+
 This is a data interchange format, so everyone needs to be talking the same language at the time of interchange. You can use other codes in your internal processes, just convert them when you export AGS format data.
